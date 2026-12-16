@@ -21,7 +21,7 @@ Pod::Spec.new do |s|
   s.public_header_files = 'MHGAdSDK-TopOnAdapter/**/*.h'
 
   s.dependency 'MHGAdSDK'
-  s.dependency 'TPNiOS', '~> 6.5.73'
+  s.dependency 'TPNiOS'
 
   s.frameworks   = 'UIKit', 'Foundation'
 end
