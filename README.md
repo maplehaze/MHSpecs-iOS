@@ -1,2 +1,1 @@
-# MHSpecs-iOS
-Specs for MHAdSDK.
+# MHAdSpecs
